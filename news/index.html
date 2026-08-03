@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>News — Woojin Kim</title>
+<link rel="stylesheet" href="../assets/css/main.css" />
+<script>
+  (function(){try{var t=localStorage.getItem('theme');if(!t)t=matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';document.documentElement.setAttribute('data-theme',t);}catch(e){document.documentElement.setAttribute('data-theme','dark');}})();
+</script>
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav__inner">
+    <a class="nav__brand" href="../index.html">
+      <span class="nav__mark">WK</span>
+      <span>Woojin&nbsp;Kim</span>
+    </a>
+    <ul class="nav__links">
+      <li><a href="../index.html">home</a></li>
+      <li><a href="../publications/index.html">publications</a></li>
+      <li><a href="index.html" class="is-active">news</a></li>
+    </ul>
+    <div class="nav__right">
+      <button class="theme-toggle" aria-label="Toggle dark / light theme" title="Toggle theme">
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+      </button>
+      <button class="nav__burger" aria-label="Open menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<div class="wrap">
+
+  <header class="page-head reveal">
+    <span class="eyebrow">News</span>
+    <h1>What's New</h1>
+    <p>Updates on papers, talks, and milestones.</p>
+  </header>
+
+  <!-- ===== updates / short news ===== -->
+  <section class="reveal">
+    <h2 class="section-head">Updates</h2>
+    <!-- ▶ EDIT: newest first. Badge classes: "mine" (yours) or "link" (external).
+         Keep the date format consistent, e.g. "2026 · Jun". -->
+    <ul class="news">
+      <li>
+        <span class="date">2026 · 04</span>
+        <span class="item"><span class="tag mine">update</span><a href="https://arxiv.org/abs/2602.03160" target="_blank" rel="noopener">VALUEFLOW</a> accepted at <b>ICML 2026</b> (Oral).</span>
+      </li>
+      <li>
+        <span class="date">2026 · 04</span>
+        <span class="item"><span class="tag mine">update</span>New preprint: <a href="https://arxiv.org/abs/2604.00007" target="_blank" rel="noopener">Dynin-Omni</a> — an omnimodal unified large diffusion language model.</span>
+      </li>
+      <li>
+        <span class="date">2025 · 09</span>
+        <span class="item"><span class="tag mine">update</span><a href="https://arxiv.org/abs/2510.26200" target="_blank" rel="noopener">Token Timestep Allocation</a> accepted at <b>NeurIPS 2025</b> (Poster).</span>
+      </li>
+      <li>
+        <span class="date">2025 · 09</span>
+        <span class="item"><span class="tag mine">update</span><a href="https://arxiv.org/abs/2509.22820" target="_blank" rel="noopener">MMPB</a> accepted at <b>NeurIPS 2025</b> (Datasets &amp; Benchmarks, Poster).</span>
+      </li>
+      <li>
+        <span class="date">2025 · 06</span>
+        <span class="item"><span class="tag mine">update</span><a href="https://arxiv.org/abs/2506.08391" target="_blank" rel="noopener">SECOND</a> accepted at <b>ICML 2025</b> (Poster).</span>
+      </li>
+      <li>
+        <span class="date">2025 · 03</span>
+        <span class="item"><span class="tag mine">update</span>Joined AIDAS Lab and started the MS–PhD program.</span>
+      </li>
+    </ul>
+  </section>
+
+  <footer class="footer">
+    <span>© 2026 Woojin Kim</span>
+    <span>AIDAS Lab · Seoul National University</span>
+  </footer>
+
+</div>
+
+<script src="../assets/js/main.js"></script>
+</body>
+</html>

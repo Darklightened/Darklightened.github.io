@@ -5,80 +5,181 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Publications — Woojin Kim</title>
 <link rel="stylesheet" href="../assets/css/main.css" />
+<script>
+  (function(){try{var t=localStorage.getItem('theme');if(!t)t=matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';document.documentElement.setAttribute('data-theme',t);}catch(e){document.documentElement.setAttribute('data-theme','dark');}})();
+</script>
 </head>
 <body>
 
 <nav class="nav">
   <div class="nav__inner">
-    <a class="nav__brand" href="../index.html">Woojin&nbsp;Kim</a>
+    <a class="nav__brand" href="../index.html">
+      <span class="nav__mark">WK</span>
+      <span>Woojin&nbsp;Kim</span>
+    </a>
     <ul class="nav__links">
-      <li><a href="../index.html">about</a></li>
+      <li><a href="../index.html">home</a></li>
       <li><a href="index.html" class="is-active">publications</a></li>
-      <li><a href="../cv/index.html">cv</a></li>
+      <li><a href="../news/index.html">news</a></li>
     </ul>
+    <div class="nav__right">
+      <button class="theme-toggle" aria-label="Toggle dark / light theme" title="Toggle theme">
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+      </button>
+      <button class="nav__burger" aria-label="Open menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+    </div>
   </div>
 </nav>
 
 <div class="wrap">
 
-  <section style="padding-top:56px;">
-    <h2 class="section-head reveal">Publications</h2>
+  <header class="page-head reveal">
+    <span class="eyebrow">Publications</span>
+    <h1>Papers &amp; Preprints</h1>
+    <p>Work on diffusion language models, value alignment, and multimodal models.
+       <span style="color:var(--accent-2)">★</span> marks selected papers. Use the filters to narrow by topic.</p>
+  </header>
 
-    <p class="muted-note reveal">
-      Template entries below — replace the titles, authors, venues, and links.
-      Use <b>2025</b> / <b>2024</b> sub-headings to group by year if you like.
-    </p>
+  <section>
+    <!-- ▶ EDIT: filter buttons. data-filter must match the data-tags on the items below. -->
+    <div class="pub-filter reveal">
+      <button data-filter="all" class="is-active">All</button>
+      <button data-filter="diffusion">Diffusion LMs</button>
+      <button data-filter="alignment">Alignment</button>
+      <button data-filter="multimodal">Multimodal / VLM</button>
+      <button data-filter="preprint">Preprints</button>
+    </div>
 
+    <!-- ▶ Newest first. To add a paper, copy one <article> block.
+         Add your teaser image: replace the text inside .pub__thumb with
+         <img src="../assets/img/<name>.png" alt="" /> -->
     <div class="pub">
-      <article class="pub__item reveal">
-        <div class="pub__thumb">paper<br>teaser</div>
+
+      <!-- 5 · VALUEFLOW (selected) -->
+      <article class="pub__item reveal" data-tags="alignment">
+        <div class="pub__thumb"><img src="../assets/img/valueflow.png" alt="VALUEFLOW overview" /></div>
         <div>
-          <div class="pub__title">Title of Your First Paper Goes Here</div>
-          <div class="pub__authors"><span class="me">Woojin Kim</span>, Coauthor A, Coauthor B, Jaeyoung Do.</div>
-          <div class="pub__venue"><b>Conference / Workshop Name</b>, 2026</div>
+          <span class="pub__badge">ICML 2026 · Oral</span>
+          <span class="pub__badge" style="background:transparent;border-color:var(--accent-2);color:var(--accent-2)">★ Selected</span>
+          <div class="pub__title">VALUEFLOW: Toward Pluralistic and Steerable Value-based Alignment in Large Language Models</div>
+          <div class="pub__authors"><span class="me">Woojin Kim</span>, Sieun Hyeon, Jusang Oh, Jaeyoung Do.</div>
+          <div class="pub__venue"><b>ICML</b>, 2026 · Oral</div>
           <div class="pub__links">
-            <a href="#">PDF</a>
-            <a href="#">arXiv</a>
-            <a href="#">Code</a>
-            <a href="#">Project</a>
-            <a href="#">BibTeX</a>
+            <a href="https://arxiv.org/abs/2602.03160" target="_blank" rel="noopener">arXiv</a>
+            <a href="https://arxiv.org/pdf/2602.03160" target="_blank" rel="noopener">PDF</a>
+            <a href="https://aidaslab.github.io/VALUEFLOW/" target="_blank" rel="noopener">Project</a>
+            <button data-copy="@inproceedings{kim2026valueflow,
+  title     = {VALUEFLOW: Toward Pluralistic and Steerable Value-based Alignment in Large Language Models},
+  author    = {Kim, Woojin and Hyeon, Sieun and Oh, Jusang and Do, Jaeyoung},
+  booktitle = {International Conference on Machine Learning (ICML)},
+  year      = {2026}
+}">Cite</button>
           </div>
         </div>
       </article>
 
-      <article class="pub__item reveal">
-        <div class="pub__thumb">paper<br>teaser</div>
+      <!-- 4 · Dynin-Omni (preprint) -->
+      <article class="pub__item reveal" data-tags="diffusion multimodal preprint">
+        <div class="pub__thumb"><img src="../assets/img/dynin-omni.png" alt="Dynin-Omni results across modalities" /></div>
         <div>
-          <div class="pub__title">Title of Your Second Paper Goes Here</div>
-          <div class="pub__authors"><span class="me">Woojin Kim</span>, Coauthor C, Jaeyoung Do.</div>
-          <div class="pub__venue"><b>Conference Name</b>, 2025</div>
+          <span class="pub__badge">Preprint · 2026</span>
+          <div class="pub__title">Dynin-Omni: Omnimodal Unified Large Diffusion Language Model</div>
+          <div class="pub__authors">Jaeik Kim, <span class="me">Woojin Kim</span>, Jihwan Hong, Yejoon Lee, Sieun Hyeon, Mintaek Lim, Yunseok Han, Dogeun Kim, Hoeun Lee, Hyunggeun Kim, Jaeyoung Do.</div>
+          <div class="pub__venue"><b>Preprint</b>, 2026</div>
           <div class="pub__links">
-            <a href="#">PDF</a>
-            <a href="#">arXiv</a>
-            <a href="#">BibTeX</a>
+            <a href="https://arxiv.org/abs/2604.00007" target="_blank" rel="noopener">arXiv</a>
+            <a href="https://arxiv.org/pdf/2604.00007" target="_blank" rel="noopener">PDF</a>
+            <a href="https://dynin.ai/omni/" target="_blank" rel="noopener">Project</a>
+            <button data-copy="@article{kim2026dynin,
+  title   = {Dynin-Omni: Omnimodal Unified Large Diffusion Language Model},
+  author  = {Kim, Jaeik and Kim, Woojin and Hong, Jihwan and Lee, Yejoon and Hyeon, Sieun and Lim, Mintaek and Han, Yunseok and Kim, Dogeun and Lee, Hoeun and Kim, Hyunggeun and Do, Jaeyoung},
+  journal = {arXiv preprint arXiv:2604.00007},
+  year    = {2026}
+}">Cite</button>
           </div>
         </div>
       </article>
 
-      <article class="pub__item reveal">
-        <div class="pub__thumb">paper<br>teaser</div>
+      <!-- 3 · MMPB -->
+      <article class="pub__item reveal" data-tags="multimodal">
+        <div class="pub__thumb"><img src="../assets/img/mmpb.png" alt="MMPB multi-modal personalization" /></div>
         <div>
-          <div class="pub__title">Title of Your Third Paper Goes Here</div>
-          <div class="pub__authors">Coauthor D, <span class="me">Woojin Kim</span>, Jaeyoung Do.</div>
-          <div class="pub__venue"><b>Preprint</b>, 2025</div>
+          <span class="pub__badge">NeurIPS 2025 · D&amp;B</span>
+          <div class="pub__title">MMPB: It's Time for Multi-Modal Personalization</div>
+          <div class="pub__authors">Jaeik Kim, <span class="me">Woojin Kim</span>, Woohyeon Park, Jaeyoung Do.</div>
+          <div class="pub__venue"><b>NeurIPS</b>, 2025 · Datasets &amp; Benchmarks Track · Poster</div>
           <div class="pub__links">
-            <a href="#">arXiv</a>
+            <a href="https://arxiv.org/abs/2509.22820" target="_blank" rel="noopener">arXiv</a>
+            <a href="https://arxiv.org/pdf/2509.22820" target="_blank" rel="noopener">PDF</a>
+            <a href="https://aidaslab.github.io/MMPB/" target="_blank" rel="noopener">Project</a>
+            <button data-copy="@inproceedings{kim2025mmpb,
+  title     = {MMPB: It's Time for Multi-Modal Personalization},
+  author    = {Kim, Jaeik and Kim, Woojin and Park, Woohyeon and Do, Jaeyoung},
+  booktitle = {Advances in Neural Information Processing Systems (NeurIPS), Datasets and Benchmarks Track},
+  year      = {2025}
+}">Cite</button>
           </div>
         </div>
       </article>
+
+      <!-- 2 · Token Timestep Allocation (selected) -->
+      <article class="pub__item reveal" data-tags="diffusion">
+        <div class="pub__thumb"><img src="../assets/img/tta.png" alt="Token Timestep Allocation illustration" /></div>
+        <div>
+          <span class="pub__badge">NeurIPS 2025 · Poster</span>
+          <span class="pub__badge" style="background:transparent;border-color:var(--accent-2);color:var(--accent-2)">★ Selected</span>
+          <div class="pub__title">Don't Let It Fade: Preserving Edits in Diffusion Language Models via Token Timestep Allocation</div>
+          <div class="pub__authors"><span class="me">Woojin Kim</span>, Jaeyoung Do.</div>
+          <div class="pub__venue"><b>NeurIPS</b>, 2025 · Poster</div>
+          <div class="pub__links">
+            <a href="https://arxiv.org/abs/2510.26200" target="_blank" rel="noopener">arXiv</a>
+            <a href="https://arxiv.org/pdf/2510.26200" target="_blank" rel="noopener">PDF</a>
+            <a href="https://aidaslab.github.io/TTA-Diffusion/" target="_blank" rel="noopener">Project</a>
+            <button data-copy="@inproceedings{kim2025tta,
+  title     = {Don't Let It Fade: Preserving Edits in Diffusion Language Models via Token Timestep Allocation},
+  author    = {Kim, Woojin and Do, Jaeyoung},
+  booktitle = {Advances in Neural Information Processing Systems (NeurIPS)},
+  year      = {2025}
+}">Cite</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- 1 · SECOND -->
+      <article class="pub__item reveal" data-tags="multimodal">
+        <div class="pub__thumb"><img src="../assets/img/second.png" alt="SECOND selective and contrastive decoding" /></div>
+        <div>
+          <span class="pub__badge">ICML 2025 · Poster</span>
+          <div class="pub__title">SECOND: Mitigating Perceptual Hallucination in Vision-Language Models via Selective and Contrastive Decoding</div>
+          <div class="pub__authors">Woohyeon Park, <span class="me">Woojin Kim</span>, Jaeik Kim, Jaeyoung Do.</div>
+          <div class="pub__venue"><b>ICML</b>, 2025 · Poster</div>
+          <div class="pub__links">
+            <a href="https://arxiv.org/abs/2506.08391" target="_blank" rel="noopener">arXiv</a>
+            <a href="https://arxiv.org/pdf/2506.08391" target="_blank" rel="noopener">PDF</a>
+            <a href="https://aidaslab.github.io/SECOND/" target="_blank" rel="noopener">Project</a>
+            <button data-copy="@inproceedings{park2025second,
+  title     = {SECOND: Mitigating Perceptual Hallucination in Vision-Language Models via Selective and Contrastive Decoding},
+  author    = {Park, Woohyeon and Kim, Woojin and Kim, Jaeik and Do, Jaeyoung},
+  booktitle = {International Conference on Machine Learning (ICML)},
+  year      = {2025}
+}">Cite</button>
+          </div>
+        </div>
+      </article>
+
     </div>
   </section>
 
   <footer class="footer">
-    <span>&copy; 2026 Woojin Kim</span>
-    <span>AIDAS Lab &middot; Seoul National University</span>
+    <span>© 2026 Woojin Kim</span>
+    <span>AIDAS Lab · Seoul National University</span>
   </footer>
 
 </div>
+
+<script src="../assets/js/main.js"></script>
 </body>
 </html>

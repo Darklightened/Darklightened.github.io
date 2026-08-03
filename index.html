@@ -6,18 +6,34 @@
 <title>Woojin Kim</title>
 <meta name="description" content="Woojin Kim — MS-PhD student at AIDAS Lab, Seoul National University. Diffusion language models and aligning LLMs to human values." />
 <link rel="stylesheet" href="assets/css/main.css" />
+<!-- set theme before paint to avoid a flash -->
+<script>
+  (function(){try{var t=localStorage.getItem('theme');if(!t)t=matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';document.documentElement.setAttribute('data-theme',t);}catch(e){document.documentElement.setAttribute('data-theme','dark');}})();
+</script>
 </head>
 <body>
 
 <!-- ===== nav ===== -->
 <nav class="nav">
   <div class="nav__inner">
-    <a class="nav__brand" href="index.html">Woojin&nbsp;Kim</a>
+    <a class="nav__brand" href="index.html">
+      <span class="nav__mark">WK</span>
+      <span>Woojin&nbsp;Kim</span>
+    </a>
     <ul class="nav__links">
-      <li><a href="index.html" class="is-active">about</a></li>
+      <li><a href="index.html" class="is-active">home</a></li>
       <li><a href="publications/index.html">publications</a></li>
-      <li><a href="cv/index.html">cv</a></li>
+      <li><a href="news/index.html">news</a></li>
     </ul>
+    <div class="nav__right">
+      <button class="theme-toggle" aria-label="Toggle dark / light theme" title="Toggle theme">
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+      </button>
+      <button class="nav__burger" aria-label="Open menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+    </div>
   </div>
 </nav>
 
@@ -26,103 +42,162 @@
   <!-- ===== hero ===== -->
   <header class="hero">
     <div class="portrait reveal">
-      <!-- Replace the placeholder below with:
-           <img src="assets/img/profile.jpg" alt="Woojin Kim" /> -->
-      <span class="portrait__ph">WK</span>
-      <span class="portrait__note">photo soon</span>
+      <img src="assets/img/profile.jpg" alt="Woojin Kim" />
     </div>
 
     <div class="intro reveal">
       <h1>Woojin Kim</h1>
-      <p class="role">MS&ndash;PhD Student, AIDAS Lab @ SNU</p>
+      <p class="role">Dept. of <b>Electrical &amp; Computer Engineering</b>, Seoul National University</p>
       <p>
-        I am a second-year MS&ndash;PhD student in the Department of
-        <strong>Electrical &amp; Computer Engineering</strong> at
-        <strong>Seoul National University</strong>, where I am a member of the
-        <a class="inline" href="#">AIDAS Lab</a>, advised by
+        I am a second-year MS–PhD student in the
+        <a class="inline" href="https://aidas.snu.ac.kr/">AIDAS Lab</a> at
+        <strong>Seoul National University</strong>, advised by
         <strong>Prof.&nbsp;Jaeyoung&nbsp;Do</strong>.
       </p>
       <p>
         My research centers on <strong>diffusion language models</strong> and on
         <strong>aligning large language models to human values</strong>, with a
-        particular interest in <em>pluralistic alignment</em> &mdash; building
-        models that can faithfully represent and reconcile the diverse values of
-        the people they serve.
+        particular interest in <em>pluralistic alignment</em>.
       </p>
 
+      <!-- ▶ EDIT: research keywords -->
+      <div class="chips">
+        <span class="chip">Diffusion LMs</span>
+        <span class="chip">Omnimodal Models</span>
+        <span class="chip">Human values in LLM</span>
+        <span class="chip">Pluralistic alignment</span>
+      </div>
+
+      <!-- ▶ EDIT: replace the href="#" with your real profile URLs -->
       <div class="socials">
-        <a href="https://www.linkedin.com/" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn">
-          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.36V9h3.41v1.56h.05c.47-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0z"/></svg>
+        <a href="mailto:wjk9904@snu.ac.kr" aria-label="Email" title="Email">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
         </a>
-        <a href="https://scholar.google.com/" target="_blank" rel="noopener" aria-label="Google Scholar" title="Google Scholar">
+        <a href="https://scholar.google.com/citations?user=TZmwN34AAAAJ&hl=ko" target="_blank" rel="noopener" aria-label="Google Scholar" title="Google Scholar">
           <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 24a7 7 0 1 1 0-14 7 7 0 0 1 0 14zm0-24L0 9.5l4.838 3.94A8 8 0 0 1 12 9a8 8 0 0 1 7.162 4.44L24 9.5z"/></svg>
+        </a>
+        <a href="https://github.com/Darklightened" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5A11.5 11.5 0 0 0 .5 12 11.5 11.5 0 0 0 8.34 23c.57.1.78-.25.78-.55v-1.9c-3.2.7-3.88-1.54-3.88-1.54-.52-1.34-1.28-1.7-1.28-1.7-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.2 1.77 1.2 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.26.73-1.55-2.56-.3-5.26-1.28-5.26-5.7 0-1.26.45-2.3 1.2-3.1-.12-.3-.52-1.48.1-3.08 0 0 .98-.32 3.2 1.2a11 11 0 0 1 5.82 0c2.22-1.52 3.2-1.2 3.2-1.2.62 1.6.22 2.78.1 3.08.75.8 1.2 1.84 1.2 3.1 0 4.43-2.7 5.4-5.27 5.69.42.36.78 1.06.78 2.14v3.18c0 .3.2.66.8.55A11.5 11.5 0 0 0 23.5 12 11.5 11.5 0 0 0 12 .5z"/></svg>
+        </a>
+        <a href="https://www.linkedin.com/in/%EC%9A%B0%EC%A7%84-%EA%B9%80-426796304/" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.36V9h3.41v1.56h.05c.47-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0z"/></svg>
         </a>
       </div>
     </div>
   </header>
 
-  <!-- ===== news ===== -->
-  <section id="news" class="reveal">
-    <h2 class="section-head">News</h2>
+  <!-- ===== research interests ===== -->
+  <section class="reveal">
+    <h2 class="section-head"><span class="idx">01</span> Research</h2>
+    <!-- ▶ EDIT: three focus areas (icon = any emoji) -->
+    <div class="cards">
+      <article class="card">
+        <div class="ico">🌀</div>
+        <h3>Diffusion Language Models</h3>
+        <p>Non-autoregressive generation, sampling dynamics, and where diffusion can outdo next-token prediction.</p>
+      </article>
+      <article class="card">
+        <div class="ico">⚖️</div>
+        <h3>Alignment to Human Values</h3>
+        <p>Steering LLMs toward what people actually value — beyond a single averaged preference.</p>
+      </article>
+      <article class="card">
+        <div class="ico">🧭</div>
+        <h3>Pluralistic Alignment</h3>
+        <p>Representing and reconciling diverse, sometimes conflicting values within one model.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ===== surveys / curated lists ===== -->
+  <section class="reveal">
+    <h2 class="section-head"><span class="idx">02</span> Surveys I Maintain</h2>
+    <!-- ▶ EDIT: curated "awesome" reading lists. One <article class="card"> each. -->
+    <div class="cards" style="grid-template-columns: repeat(2, 1fr);">
+      <article class="card">
+        <div class="ico">🌀</div>
+        <h3>Awesome Diffusion LLM</h3>
+        <p>A curated, community reading list on diffusion-based language models — methods, sampling, and applications.</p>
+        <a class="section-link" style="display:inline-block;margin-top:14px" href="https://github.com/AIDASLab/Awesome-Diffusion-LLM" target="_blank" rel="noopener">★ GitHub ↗</a>
+      </article>
+      <article class="card">
+        <div class="ico">🧭</div>
+        <h3>Awesome LLM Values &amp; Pluralistic Alignment</h3>
+        <p>Papers and resources on aligning LLMs to human values, with a focus on pluralistic alignment.</p>
+        <a class="section-link" style="display:inline-block;margin-top:14px" href="https://github.com/AIDASLab/Awesome-LLM-Values-and-Pluralistic-Alignment" target="_blank" rel="noopener">★ GitHub ↗</a>
+      </article>
+    </div>
+  </section>
+
+  <!-- ===== news preview ===== -->
+  <section class="reveal">
+    <h2 class="section-head">
+      <span class="idx">03</span> News
+      <a class="section-link" href="news/index.html">all news →</a>
+    </h2>
+    <!-- ▶ EDIT: show your 3 most recent items here; full list lives in news/ -->
     <ul class="news">
       <li>
-        <span class="date">2026 &middot; ??</span>
-        <span class="item">Placeholder — add your latest news here (e.g. paper accepted, talk, award).</span>
+        <span class="date">2026 · 04</span>
+        <span class="item"><span class="tag mine">update</span><a href="https://arxiv.org/abs/2602.03160" target="_blank" rel="noopener">VALUEFLOW</a> accepted at <b>ICML 2026</b> as an Oral.</span>
       </li>
       <li>
-        <span class="date">2025 &middot; ??</span>
-        <span class="item">Placeholder — another news item. You can include a <a href="#">link</a> like this.</span>
+        <span class="date">2026 · 04</span>
+        <span class="item"><span class="tag mine">update</span>New preprint: <a href="https://arxiv.org/abs/2604.00007" target="_blank" rel="noopener">Dynin-Omni</a> — an omnimodal unified large diffusion language model.</span>
       </li>
       <li>
-        <span class="date">2025 &middot; ??</span>
-        <span class="item">Placeholder — joined AIDAS Lab / started the MS&ndash;PhD program, etc.</span>
+        <span class="date">2025 · 09</span>
+        <span class="item"><span class="tag mine">update</span>Two papers accepted at <b>NeurIPS 2025</b> — Token Timestep Allocation (Poster) and MMPB (Datasets &amp; Benchmarks, Poster).</span>
       </li>
     </ul>
   </section>
 
-  <!-- ===== publications (preview) ===== -->
-  <section id="publications" class="reveal">
-    <h2 class="section-head">Publications</h2>
+  <!-- ===== selected publications ===== -->
+  <section class="reveal">
+    <h2 class="section-head">
+      <span class="idx">04</span> Selected Publications
+      <a class="section-link" href="publications/index.html">all publications →</a>
+    </h2>
     <div class="pub">
+      <!-- ▶ Add teaser images: replace text inside .pub__thumb with <img src="assets/img/<name>.png" alt="" /> -->
       <article class="pub__item">
-        <div class="pub__thumb">paper<br>teaser</div>
+        <div class="pub__thumb"><img src="assets/img/valueflow.png" alt="VALUEFLOW overview" /></div>
         <div>
-          <div class="pub__title">Title of Your First Paper Goes Here</div>
-          <div class="pub__authors"><span class="me">Woojin Kim</span>, Coauthor A, Coauthor B, Jaeyoung Do.</div>
-          <div class="pub__venue"><b>Venue / Workshop</b>, 2026</div>
+          <span class="pub__badge">ICML 2026 · Oral</span>
+          <div class="pub__title">VALUEFLOW: Toward Pluralistic and Steerable Value-based Alignment in Large Language Models</div>
+          <div class="pub__authors"><span class="me">Woojin Kim</span>, Sieun Hyeon, Jusang Oh, Jaeyoung Do.</div>
+          <div class="pub__venue"><b>ICML</b>, 2026 · Oral</div>
           <div class="pub__links">
-            <a href="#">PDF</a>
-            <a href="#">arXiv</a>
-            <a href="#">Code</a>
-            <a href="#">BibTeX</a>
+            <a href="https://arxiv.org/abs/2602.03160" target="_blank" rel="noopener">arXiv</a>
+            <a href="https://aidaslab.github.io/VALUEFLOW/" target="_blank" rel="noopener">Project</a>
           </div>
         </div>
       </article>
 
       <article class="pub__item">
-        <div class="pub__thumb">paper<br>teaser</div>
+        <div class="pub__thumb"><img src="assets/img/tta.png" alt="Token Timestep Allocation illustration" /></div>
         <div>
-          <div class="pub__title">Title of Your Second Paper Goes Here</div>
-          <div class="pub__authors"><span class="me">Woojin Kim</span>, Coauthor C, Jaeyoung Do.</div>
-          <div class="pub__venue"><b>Venue</b>, 2025</div>
+          <span class="pub__badge">NeurIPS 2025 · Poster</span>
+          <div class="pub__title">Don't Let It Fade: Preserving Edits in Diffusion Language Models via Token Timestep Allocation</div>
+          <div class="pub__authors"><span class="me">Woojin Kim</span>, Jaeyoung Do.</div>
+          <div class="pub__venue"><b>NeurIPS</b>, 2025 · Poster</div>
           <div class="pub__links">
-            <a href="#">PDF</a>
-            <a href="#">arXiv</a>
+            <a href="https://arxiv.org/abs/2510.26200" target="_blank" rel="noopener">arXiv</a>
+            <a href="https://aidaslab.github.io/TTA-Diffusion/" target="_blank" rel="noopener">Project</a>
           </div>
         </div>
       </article>
     </div>
-    <p style="margin-top:18px;font-size:0.9rem;">
-      <a class="inline" href="publications/index.html">See all publications &rarr;</a>
-    </p>
   </section>
 
   <!-- ===== footer ===== -->
   <footer class="footer">
-    <span>&copy; 2026 Woojin Kim</span>
-    <span>AIDAS Lab &middot; Seoul National University</span>
+    <span>© 2026 Woojin Kim</span>
+    <span>AIDAS Lab · Seoul National University</span>
   </footer>
 
 </div>
+
+<script src="assets/js/main.js"></script>
 </body>
 </html>
