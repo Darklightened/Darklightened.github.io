@@ -50,13 +50,56 @@
       <button data-filter="diffusion">Diffusion LMs</button>
       <button data-filter="alignment">Alignment</button>
       <button data-filter="multimodal">Multimodal / VLM</button>
-      <button data-filter="preprint">Preprints</button>
     </div>
 
     <!-- ▶ Newest first. To add a paper, copy one <article> block.
          Add your teaser image: replace the text inside .pub__thumb with
          <img src="../assets/img/<name>.png" alt="" /> -->
     <div class="pub">
+
+      <!-- 9 · Dynin-Omni (selected) -->
+      <article class="pub__item reveal" data-tags="diffusion multimodal">
+        <div class="pub__thumb"><img src="../assets/img/dynin-omni.png" alt="Dynin-Omni results across modalities" /></div>
+        <div>
+          <span class="pub__badge">ICLR 2027 · Poster</span>
+          <span class="pub__badge" style="background:transparent;border-color:var(--accent-2);color:var(--accent-2)">★ Selected</span>
+          <div class="pub__title">Dynin-Omni: Omnimodal Unified Large Diffusion Language Model</div>
+          <div class="pub__authors">Jaeik Kim, <span class="me">Woojin Kim</span>, Jihwan Hong, Yejoon Lee, Sieun Hyeon, Mintaek Lim, Yunseok Han, Dogeun Kim, Hoeun Lee, Hyeonggeun Kim, Jinhyeok Kim, Jaeyoung Do.</div>
+          <div class="pub__venue"><b>ICLR</b>, 2027 · Poster</div>
+          <div class="pub__links">
+            <a href="https://arxiv.org/abs/2604.00007" target="_blank" rel="noopener">arXiv</a>
+            <a href="https://arxiv.org/pdf/2604.00007" target="_blank" rel="noopener">PDF</a>
+            <a href="https://dynin.ai/omni/" target="_blank" rel="noopener">Project</a>
+            <button data-copy="@inproceedings{kim2027dynin,
+  title     = {Dynin-Omni: Omnimodal Unified Large Diffusion Language Model},
+  author    = {Kim, Jaeik and Kim, Woojin and Hong, Jihwan and Lee, Yejoon and Hyeon, Sieun and Lim, Mintaek and Han, Yunseok and Kim, Dogeun and Lee, Hoeun and Kim, Hyeonggeun and Kim, Jinhyeok and Do, Jaeyoung},
+  booktitle = {International Conference on Learning Representations (ICLR)},
+  year      = {2027}
+}">Cite</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- 8 · Omni-StoryBench -->
+      <article class="pub__item reveal" data-tags="multimodal">
+        <div class="pub__thumb"><img src="../assets/img/omnistorybench.png" alt="Omni-StoryBench overview" /></div>
+        <div>
+          <span class="pub__badge">ICLR 2027 · Poster</span>
+          <div class="pub__title">What Comes Next? Omni-StoryBench for Evaluating Story-Grounded Omnimodal Generation</div>
+          <div class="pub__authors">Sieun Hyeon, Yejoon Lee, Mintaek Lim, <span class="me">Woojin Kim</span>, Jaeik Kim, Jaeyoung Do.</div>
+          <div class="pub__venue"><b>ICLR</b>, 2027 · Poster</div>
+          <div class="pub__links">
+            <a href="https://arxiv.org/abs/2609.37317" target="_blank" rel="noopener">arXiv</a>
+            <a href="https://arxiv.org/pdf/2609.37317" target="_blank" rel="noopener">PDF</a>
+            <button data-copy="@inproceedings{hyeon2027omnistorybench,
+  title     = {What Comes Next? Omni-StoryBench for Evaluating Story-Grounded Omnimodal Generation},
+  author    = {Hyeon, Sieun and Lee, Yejoon and Lim, Mintaek and Kim, Woojin and Kim, Jaeik and Do, Jaeyoung},
+  booktitle = {International Conference on Learning Representations (ICLR)},
+  year      = {2027}
+}">Cite</button>
+          </div>
+        </div>
+      </article>
 
       <!-- 7 · Distributional Value Profiling (selected) -->
       <article class="pub__item reveal" data-tags="alignment">
@@ -83,28 +126,7 @@
         </div>
       </article>
 
-      <!-- 6 · Omni-StoryBench (preprint) -->
-      <article class="pub__item reveal" data-tags="multimodal preprint">
-        <div class="pub__thumb"><img src="../assets/img/omnistorybench.png" alt="Omni-StoryBench overview" /></div>
-        <div>
-          <span class="pub__badge">Preprint · 2026</span>
-          <div class="pub__title">What Comes Next? Omni-StoryBench for Evaluating Story-Grounded Omnimodal Generation</div>
-          <div class="pub__authors">Sieun Hyeon, Yejoon Lee, Mintaek Lim, <span class="me">Woojin Kim</span>, Jaeik Kim, Jaeyoung Do.</div>
-          <div class="pub__venue"><b>Preprint</b>, 2026</div>
-          <div class="pub__links">
-            <a href="https://arxiv.org/abs/2609.37317" target="_blank" rel="noopener">arXiv</a>
-            <a href="https://arxiv.org/pdf/2609.37317" target="_blank" rel="noopener">PDF</a>
-            <button data-copy="@article{hyeon2026omnistorybench,
-  title   = {What Comes Next? Omni-StoryBench for Evaluating Story-Grounded Omnimodal Generation},
-  author  = {Hyeon, Sieun and Lee, Yejoon and Lim, Mintaek and Kim, Woojin and Kim, Jaeik and Do, Jaeyoung},
-  journal = {arXiv preprint arXiv:2609.37317},
-  year    = {2026}
-}">Cite</button>
-          </div>
-        </div>
-      </article>
-
-      <!-- 5 · VALUEFLOW (selected) -->
+      <!-- 6 · VALUEFLOW (selected) -->
       <article class="pub__item reveal" data-tags="alignment">
         <div class="pub__thumb"><img src="../assets/img/valueflow.png" alt="VALUEFLOW overview" /></div>
         <div>
@@ -127,29 +149,7 @@
         </div>
       </article>
 
-      <!-- 4 · Dynin-Omni (preprint) -->
-      <article class="pub__item reveal" data-tags="diffusion multimodal preprint">
-        <div class="pub__thumb"><img src="../assets/img/dynin-omni.png" alt="Dynin-Omni results across modalities" /></div>
-        <div>
-          <span class="pub__badge">Preprint · 2026</span>
-          <div class="pub__title">Dynin-Omni: Omnimodal Unified Large Diffusion Language Model</div>
-          <div class="pub__authors">Jaeik Kim, <span class="me">Woojin Kim</span>, Jihwan Hong, Yejoon Lee, Sieun Hyeon, Mintaek Lim, Yunseok Han, Dogeun Kim, Hoeun Lee, Hyunggeun Kim, Jaeyoung Do.</div>
-          <div class="pub__venue"><b>Preprint</b>, 2026</div>
-          <div class="pub__links">
-            <a href="https://arxiv.org/abs/2604.00007" target="_blank" rel="noopener">arXiv</a>
-            <a href="https://arxiv.org/pdf/2604.00007" target="_blank" rel="noopener">PDF</a>
-            <a href="https://dynin.ai/omni/" target="_blank" rel="noopener">Project</a>
-            <button data-copy="@article{kim2026dynin,
-  title   = {Dynin-Omni: Omnimodal Unified Large Diffusion Language Model},
-  author  = {Kim, Jaeik and Kim, Woojin and Hong, Jihwan and Lee, Yejoon and Hyeon, Sieun and Lim, Mintaek and Han, Yunseok and Kim, Dogeun and Lee, Hoeun and Kim, Hyunggeun and Do, Jaeyoung},
-  journal = {arXiv preprint arXiv:2604.00007},
-  year    = {2026}
-}">Cite</button>
-          </div>
-        </div>
-      </article>
-
-      <!-- 3 · MMPB -->
+      <!-- 5 · MMPB -->
       <article class="pub__item reveal" data-tags="multimodal">
         <div class="pub__thumb"><img src="../assets/img/mmpb.png" alt="MMPB multi-modal personalization" /></div>
         <div>
@@ -171,7 +171,7 @@
         </div>
       </article>
 
-      <!-- 2 · Token Timestep Allocation (selected) -->
+      <!-- 4 · Token Timestep Allocation (selected) -->
       <article class="pub__item reveal" data-tags="diffusion">
         <div class="pub__thumb"><img src="../assets/img/tta.png" alt="Token Timestep Allocation illustration" /></div>
         <div>
@@ -194,7 +194,7 @@
         </div>
       </article>
 
-      <!-- 1 · SECOND -->
+      <!-- 3 · SECOND -->
       <article class="pub__item reveal" data-tags="multimodal">
         <div class="pub__thumb"><img src="../assets/img/second.png" alt="SECOND selective and contrastive decoding" /></div>
         <div>
